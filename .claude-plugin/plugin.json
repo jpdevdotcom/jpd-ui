@@ -1,0 +1,19 @@
+{
+  "name": "jpd-ui",
+  "version": "1.0.0",
+  "description": "A calm, minimal UI system: white grouped panels defined by hairline edges, navy ink, one blue signal, Geist type, and motion that settles without overshoot. Built for portfolios, résumés, dashboards and docs that need to read clean and technical.",
+  "author": {
+    "name": "Jan Phillip Dacallos"
+  },
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "design-system",
+    "ui",
+    "ux",
+    "daisyui",
+    "tailwind",
+    "minimal",
+    "portfolio"
+  ]
+}

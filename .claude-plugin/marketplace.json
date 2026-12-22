@@ -1,0 +1,16 @@
+{
+  "name": "jpd-ui",
+  "owner": {
+    "name": "Jan Phillip Dacallos"
+  },
+  "metadata": {
+    "description": "The JPD UI design system as a Claude Code skill."
+  },
+  "plugins": [
+    {
+      "name": "jpd-ui",
+      "source": "./",
+      "description": "Design and review interfaces in the JPD UI style: grouped hairline panels, one accent, quiet type, settling motion."
+    }
+  ]
+}
