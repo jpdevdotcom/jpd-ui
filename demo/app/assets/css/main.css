@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* The skill's own theme file, copied here by `npm run theme` before every run
+   (Tailwind resolves its DaisyUI plugin from this folder). What you see is
+   exactly what the skill hands to a new project. */
+@import "./jpd-ui.css";
