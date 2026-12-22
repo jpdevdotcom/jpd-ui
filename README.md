@@ -65,6 +65,10 @@ skills/jpd-ui/
     jpd-ui.css              Tailwind 4 + DaisyUI 5 theme, with plain CSS tokens too
 ```
 
+## Demo
+
+`demo/` is a Nuxt and DaisyUI page built with the skill, so you can see the look before installing it: the palette in both themes, the type scale, components, patterns and motion. Run it with `cd demo && npm install && npm run dev`.
+
 ## Origin
 
 The system comes from the portfolio of Jan Phillip Dacallos, built with Nuxt, Tailwind CSS and DaisyUI.
