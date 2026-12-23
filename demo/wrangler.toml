@@ -1,0 +1,4 @@
+# Cloudflare Pages: `npm run deploy` builds the static site and uploads it.
+name = "jpd-ui"
+pages_build_output_dir = ".output/public"
+compatibility_date = "2026-12-01"
